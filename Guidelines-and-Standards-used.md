@@ -1,0 +1,1 @@
+https://opensource.com/article/19/12/bash-script-template
